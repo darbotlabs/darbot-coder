@@ -148,6 +148,11 @@ git clone https://github.com/DarbotFramework/darbot-coder.git
 pnpm install
 ```
 
+TypeScript 7 (`tsc`) is the production compiler, while the TypeScript 6
+compatibility compiler (`tsc6`) remains available for eslint, plugins, and other
+compiler-API consumers. Validate and produce release artifacts with the existing
+workspace commands: `pnpm check-types`, `pnpm build`, `pnpm bundle`, and `pnpm vsix`.
+
 3. **Configure environment variables**:
 
     Copy `.env` to `.env.local` (or another untracked filename) and fill in the credentials described in [Environment Configuration](#environment-configuration).
