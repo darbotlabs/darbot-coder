@@ -33,8 +33,7 @@
 		"@tailwindcss/vite": "^4.0.0",
 		"@tanstack/react-query": "^5.68.0",
 		"@vscode/codicons": "^0.0.36",
-
-		"axios": "^1.13.5",
+		"axios": "^1.15.0",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
 		"cmdk": "^1.0.0",
@@ -45,7 +44,7 @@
 		"fzf": "^0.5.2",
 		"hast-util-to-jsx-runtime": "^2.3.6",
 		"i18next": "^25.0.0",
-		"i18next-http-backend": "^3.0.2",
+		"i18next-http-backend": "^3.0.5",
 		"katex": "^0.16.11",
 		"knuth-shuffle-seeded": "^1.0.6",
 		"lru-cache": "^11.1.0",
